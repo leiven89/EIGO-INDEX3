@@ -28,7 +28,7 @@ async function boot() {
       h('p', {}, 'index.html を直接開いた場合は動作しません。README の「起動方法」を参照し、ローカルサーバー経由で開いてください。')));
     return;
   }
-  const store = new SaveStore();
+  const store = new SaveStore(pickStorage());
   store.load();
   const game = new Game(data, store);
   const speech = new Speech(() => store.data.settings);
@@ -61,6 +61,20 @@ async function boot() {
 
   // バックグラウンドに回ったときもセーブ
   document.addEventListener('visibilitychange', () => { if (document.hidden) store.save(); });
+}
+
+// localStorage が使えない環境（埋め込み表示・プライベートモード等）ではメモリに保存する
+function pickStorage() {
+  try {
+    const ls = window.localStorage;
+    const k = '__gq_test__';
+    ls.setItem(k, '1');
+    ls.removeItem(k);
+    return ls;
+  } catch {
+    const m = new Map();
+    return { getItem: k => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)), removeItem: k => m.delete(k) };
+  }
 }
 
 boot();
