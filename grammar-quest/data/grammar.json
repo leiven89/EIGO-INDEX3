@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "grammar": [
+    {
+      "id": "be_verb",
+      "nameJa": "be動詞",
+      "world": 1,
+      "summaryJa": "am / is / are は「〜です」「〜にいる・ある」を表します。主語がIならam、youや複数ならare、それ以外の単数ならisを使います。",
+      "patternJa": "主語 → be動詞 → 補語（名詞・形容詞）や場所",
+      "distractorNotes": {
+        "am": "amは主語がIのときだけ使います。",
+        "is": "isは主語がhe・she・itや単数の人・物（I・you以外）のときに使います。",
+        "are": "areは主語がyouや複数のときに使います。",
+        "be": "beは原形です。現在の文ではam・is・areのどれかに変えます。"
+      }
+    },
+    {
+      "id": "general_verb",
+      "nameJa": "一般動詞",
+      "world": 1,
+      "summaryJa": "play・like・haveなど、動作や状態を表す動詞です。be動詞と同じ文で一緒には使いません。",
+      "patternJa": "主語 → 一般動詞 → 目的語 → 場所 → 時",
+      "distractorNotes": {
+        "am": "この文には動作や状態を表す一般動詞が必要です。be動詞と一般動詞は一緒に使いません。",
+        "is": "この文には動作や状態を表す一般動詞が必要です。be動詞と一般動詞は一緒に使いません。",
+        "are": "この文には動作や状態を表す一般動詞が必要です。be動詞と一般動詞は一緒に使いません。"
+      }
+    },
+    {
+      "id": "word_order",
+      "nameJa": "基本語順",
+      "world": 1,
+      "summaryJa": "英語は「主語 → 動詞 → 目的語 → 場所 → 時」の順に並べます。形容詞は名詞の前、always・oftenなどの頻度の副詞は一般動詞の前・be動詞の後ろに置きます。",
+      "patternJa": "主語 → 動詞 → 目的語 → 場所 → 時",
+      "distractorNotes": {}
+    },
+    {
+      "id": "third_person",
+      "nameJa": "三人称単数",
+      "world": 1,
+      "summaryJa": "主語がhe・she・itや単数の人・物で、現在の肯定文のとき、一般動詞に-s / -esを付けます。haveはhasになります。",
+      "patternJa": "三人称単数の主語 → 動詞＋s/es → 目的語",
+      "distractorNotes": {}
+    },
+    {
+      "id": "negative",
+      "nameJa": "否定文",
+      "world": 1,
+      "summaryJa": "be動詞の文はbe動詞の後ろにnotを置きます。一般動詞の文は動詞の前にdon't / doesn'tを置き、動詞は原形にします。",
+      "patternJa": "主語 → be動詞＋not ／ 主語 → don't・doesn't → 動詞の原形",
+      "distractorNotes": {}
+    },
+    {
+      "id": "question",
+      "nameJa": "疑問文",
+      "world": 1,
+      "summaryJa": "be動詞の文はbe動詞を主語の前に出します。一般動詞の文は文の最初にDo / Doesを置き、動詞は原形にします。",
+      "patternJa": "be動詞 → 主語 → 〜? ／ Do・Does → 主語 → 動詞の原形 → 〜?",
+      "distractorNotes": {}
+    }
+  ]
+}

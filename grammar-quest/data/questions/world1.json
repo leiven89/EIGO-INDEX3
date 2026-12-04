@@ -1,0 +1,3887 @@
+{
+  "version": 1,
+  "world": 1,
+  "questions": [
+    {
+      "id": "w1_0001",
+      "type": "reorder",
+      "category": "be_verb",
+      "difficulty": 1,
+      "questionJa": "私は幸せです。",
+      "words": [
+        "I",
+        "am",
+        "happy"
+      ],
+      "acceptedAnswers": [
+        "I am happy."
+      ],
+      "explanationJa": "主語がIのとき、be動詞はamを使います。「主語 + be動詞 + 形容詞」で「〜です」という状態を表します。",
+      "structure": [
+        {
+          "text": "I",
+          "role": "主語"
+        },
+        {
+          "text": "am",
+          "role": "be動詞"
+        },
+        {
+          "text": "happy",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0002",
+      "type": "reorder",
+      "category": "be_verb",
+      "difficulty": 1,
+      "questionJa": "あなたは学生です。",
+      "words": [
+        "You",
+        "are",
+        "a student"
+      ],
+      "acceptedAnswers": [
+        "You are a student."
+      ],
+      "explanationJa": "主語がYouのとき、be動詞はareを使います。studentは数えられる名詞なので、1人ならaを付けてa studentにします。",
+      "structure": [
+        {
+          "text": "You",
+          "role": "主語"
+        },
+        {
+          "text": "are",
+          "role": "be動詞"
+        },
+        {
+          "text": "a student",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0003",
+      "type": "reorder",
+      "category": "be_verb",
+      "difficulty": 1,
+      "questionJa": "彼は先生です。",
+      "words": [
+        "He",
+        "is",
+        "a teacher"
+      ],
+      "acceptedAnswers": [
+        "He is a teacher."
+      ],
+      "explanationJa": "主語がHe（三人称の単数）なので、be動詞はisを使います。",
+      "structure": [
+        {
+          "text": "He",
+          "role": "主語"
+        },
+        {
+          "text": "is",
+          "role": "be動詞"
+        },
+        {
+          "text": "a teacher",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0004",
+      "type": "reorder",
+      "category": "be_verb",
+      "difficulty": 1,
+      "questionJa": "これは私のペンです。",
+      "words": [
+        "This",
+        "is",
+        "my pen"
+      ],
+      "acceptedAnswers": [
+        "This is my pen."
+      ],
+      "explanationJa": "「これは〜です」はThis is 〜。thisは単数なのでisを使います。my（私の）が付くときはaを付けません。",
+      "structure": [
+        {
+          "text": "This",
+          "role": "主語"
+        },
+        {
+          "text": "is",
+          "role": "be動詞"
+        },
+        {
+          "text": "my pen",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0005",
+      "type": "reorder",
+      "category": "be_verb",
+      "difficulty": 1,
+      "questionJa": "私たちは友達です。",
+      "words": [
+        "We",
+        "are",
+        "friends"
+      ],
+      "acceptedAnswers": [
+        "We are friends."
+      ],
+      "explanationJa": "主語がWe（複数）なので、be動詞はareを使います。友達が複数なのでfriendsと複数形になります。",
+      "structure": [
+        {
+          "text": "We",
+          "role": "主語"
+        },
+        {
+          "text": "are",
+          "role": "be動詞"
+        },
+        {
+          "text": "friends",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0006",
+      "type": "reorder",
+      "category": "be_verb",
+      "difficulty": 2,
+      "questionJa": "その犬はとても大きいです。",
+      "words": [
+        "The dog",
+        "is",
+        "very",
+        "big"
+      ],
+      "acceptedAnswers": [
+        "The dog is very big."
+      ],
+      "explanationJa": "主語のThe dogは単数なのでisを使います。veryは形容詞bigの前に置いて「とても」と強めます。",
+      "structure": [
+        {
+          "text": "The dog",
+          "role": "主語"
+        },
+        {
+          "text": "is",
+          "role": "be動詞"
+        },
+        {
+          "text": "very",
+          "role": "修飾語"
+        },
+        {
+          "text": "big",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0007",
+      "type": "reorder",
+      "category": "be_verb",
+      "difficulty": 2,
+      "questionJa": "彼女は台所にいます。",
+      "words": [
+        "She",
+        "is",
+        "in the kitchen"
+      ],
+      "acceptedAnswers": [
+        "She is in the kitchen."
+      ],
+      "explanationJa": "be動詞の後ろに場所を表す語句が来ると「〜にいる・ある」という意味になります。主語がSheなのでisです。",
+      "structure": [
+        {
+          "text": "She",
+          "role": "主語"
+        },
+        {
+          "text": "is",
+          "role": "be動詞"
+        },
+        {
+          "text": "in the kitchen",
+          "role": "場所"
+        }
+      ],
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0008",
+      "type": "reorder",
+      "category": "be_verb",
+      "difficulty": 2,
+      "questionJa": "トムとケンは兄弟です。",
+      "words": [
+        "Tom and Ken",
+        "are",
+        "brothers"
+      ],
+      "acceptedAnswers": [
+        "Tom and Ken are brothers."
+      ],
+      "explanationJa": "「トムとケン」は2人なので複数扱いです。be動詞はareを使い、brothersも複数形にします。",
+      "structure": [
+        {
+          "text": "Tom and Ken",
+          "role": "主語"
+        },
+        {
+          "text": "are",
+          "role": "be動詞"
+        },
+        {
+          "text": "brothers",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0009",
+      "type": "reorder",
+      "category": "be_verb",
+      "difficulty": 2,
+      "questionJa": "その本は机の上にあります。",
+      "words": [
+        "The book",
+        "is",
+        "on the desk"
+      ],
+      "acceptedAnswers": [
+        "The book is on the desk."
+      ],
+      "explanationJa": "The bookは単数なのでisを使います。on the deskは「机の上に」という場所を表します。",
+      "structure": [
+        {
+          "text": "The book",
+          "role": "主語"
+        },
+        {
+          "text": "is",
+          "role": "be動詞"
+        },
+        {
+          "text": "on the desk",
+          "role": "場所"
+        }
+      ],
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0010",
+      "type": "choice",
+      "category": "be_verb",
+      "difficulty": 1,
+      "questionJa": "彼女は学生です。",
+      "sentence": "She ___ a student.",
+      "choices": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": "is",
+      "acceptedAnswers": [
+        "She is a student."
+      ],
+      "explanationJa": "主語がShe（三人称の単数）なので、be動詞はisを使います。",
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0011",
+      "type": "choice",
+      "category": "be_verb",
+      "difficulty": 1,
+      "questionJa": "私は日本出身です。",
+      "sentence": "I ___ from Japan.",
+      "choices": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": "am",
+      "acceptedAnswers": [
+        "I am from Japan."
+      ],
+      "explanationJa": "主語がIのとき、be動詞は必ずamです。be from 〜で「〜の出身である」という意味です。",
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0012",
+      "type": "choice",
+      "category": "be_verb",
+      "difficulty": 1,
+      "questionJa": "彼らは私のクラスメートです。",
+      "sentence": "They ___ my classmates.",
+      "choices": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": "are",
+      "acceptedAnswers": [
+        "They are my classmates."
+      ],
+      "explanationJa": "主語がThey（複数）なので、be動詞はareを使います。",
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0013",
+      "type": "choice",
+      "category": "be_verb",
+      "difficulty": 1,
+      "questionJa": "あなたはとても親切です。",
+      "sentence": "You ___ very kind.",
+      "choices": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": "are",
+      "acceptedAnswers": [
+        "You are very kind."
+      ],
+      "explanationJa": "主語がYouのとき、相手が1人でもbe動詞はareを使います。",
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0014",
+      "type": "choice",
+      "category": "be_verb",
+      "difficulty": 1,
+      "questionJa": "私の母は看護師です。",
+      "sentence": "My mother ___ a nurse.",
+      "choices": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": "is",
+      "acceptedAnswers": [
+        "My mother is a nurse."
+      ],
+      "explanationJa": "My mother（私の母）は1人で、I・you以外なのでisを使います。",
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0015",
+      "type": "choice",
+      "category": "be_verb",
+      "difficulty": 2,
+      "questionJa": "これらのりんごは甘いです。",
+      "sentence": "These apples ___ sweet.",
+      "choices": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": "are",
+      "acceptedAnswers": [
+        "These apples are sweet."
+      ],
+      "explanationJa": "These apples（これらのりんご）は複数なので、be動詞はareを使います。",
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0016",
+      "type": "choice",
+      "category": "be_verb",
+      "difficulty": 2,
+      "questionJa": "ケンと私は同じクラスです。",
+      "sentence": "Ken and I ___ in the same class.",
+      "choices": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": "are",
+      "acceptedAnswers": [
+        "Ken and I are in the same class."
+      ],
+      "explanationJa": "「Ken and I」は2人なので複数扱いです。Iが含まれていてもamではなくareを使います。",
+      "choiceNotes": {
+        "am": "amは主語がI 1人だけのときに使います。「Ken and I」は2人なので複数扱いです。"
+      },
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0017",
+      "type": "choice",
+      "category": "be_verb",
+      "difficulty": 2,
+      "questionJa": "今日は晴れです。",
+      "sentence": "It ___ sunny today.",
+      "choices": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": "is",
+      "acceptedAnswers": [
+        "It is sunny today."
+      ],
+      "explanationJa": "天気を表す文では主語にItを使います。Itは単数なのでisです。",
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0018",
+      "type": "choice",
+      "category": "be_verb",
+      "difficulty": 2,
+      "questionJa": "このかばんは重いです。",
+      "sentence": "This bag ___ heavy.",
+      "choices": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": "is",
+      "acceptedAnswers": [
+        "This bag is heavy."
+      ],
+      "explanationJa": "This bag（このかばん）は単数なのでisを使います。",
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0019",
+      "type": "fix",
+      "category": "be_verb",
+      "difficulty": 2,
+      "questionJa": "私はおなかがすいています。",
+      "wrongSentence": "I is hungry.",
+      "acceptedAnswers": [
+        "I am hungry."
+      ],
+      "explanationJa": "主語がIのとき、be動詞はisではなくamを使います。",
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0020",
+      "type": "fix",
+      "category": "be_verb",
+      "difficulty": 2,
+      "questionJa": "彼らは公園にいます。",
+      "wrongSentence": "They is in the park.",
+      "acceptedAnswers": [
+        "They are in the park."
+      ],
+      "explanationJa": "主語がThey（複数）なので、be動詞はareを使います。",
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0021",
+      "type": "fix",
+      "category": "be_verb",
+      "difficulty": 2,
+      "questionJa": "私の姉は背が高いです。",
+      "wrongSentence": "My sister are tall.",
+      "acceptedAnswers": [
+        "My sister is tall."
+      ],
+      "explanationJa": "My sister（私の姉）は1人なので、be動詞はisを使います。",
+      "grammarTags": [
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0022",
+      "type": "reorder",
+      "category": "general_verb",
+      "difficulty": 1,
+      "questionJa": "私はテニスをします。",
+      "words": [
+        "I",
+        "play",
+        "tennis"
+      ],
+      "acceptedAnswers": [
+        "I play tennis."
+      ],
+      "explanationJa": "playは「（スポーツを）する」という一般動詞です。「主語 + 動詞 + 目的語」の順に並べます。",
+      "structure": [
+        {
+          "text": "I",
+          "role": "主語"
+        },
+        {
+          "text": "play",
+          "role": "動詞"
+        },
+        {
+          "text": "tennis",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0023",
+      "type": "reorder",
+      "category": "general_verb",
+      "difficulty": 1,
+      "questionJa": "私たちは英語を勉強します。",
+      "words": [
+        "We",
+        "study",
+        "English"
+      ],
+      "acceptedAnswers": [
+        "We study English."
+      ],
+      "explanationJa": "studyは「〜を勉強する」という一般動詞です。主語の後に動詞、その後に目的語を置きます。",
+      "structure": [
+        {
+          "text": "We",
+          "role": "主語"
+        },
+        {
+          "text": "study",
+          "role": "動詞"
+        },
+        {
+          "text": "English",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0024",
+      "type": "reorder",
+      "category": "general_verb",
+      "difficulty": 1,
+      "questionJa": "あなたはりんごが好きです。",
+      "words": [
+        "You",
+        "like",
+        "apples"
+      ],
+      "acceptedAnswers": [
+        "You like apples."
+      ],
+      "explanationJa": "「〜が好き」はlikeで表します。好きなもの全般を言うときは、数えられる名詞を複数形（apples）にします。",
+      "structure": [
+        {
+          "text": "You",
+          "role": "主語"
+        },
+        {
+          "text": "like",
+          "role": "動詞"
+        },
+        {
+          "text": "apples",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0025",
+      "type": "reorder",
+      "category": "general_verb",
+      "difficulty": 1,
+      "questionJa": "彼らは毎朝牛乳を飲みます。",
+      "words": [
+        "They",
+        "drink",
+        "milk",
+        "every morning"
+      ],
+      "acceptedAnswers": [
+        "They drink milk every morning."
+      ],
+      "explanationJa": "drinkは「〜を飲む」。every morning（毎朝）のような時を表す語句は文の最後に置くのが基本です。",
+      "structure": [
+        {
+          "text": "They",
+          "role": "主語"
+        },
+        {
+          "text": "drink",
+          "role": "動詞"
+        },
+        {
+          "text": "milk",
+          "role": "目的語"
+        },
+        {
+          "text": "every morning",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0026",
+      "type": "reorder",
+      "category": "general_verb",
+      "difficulty": 2,
+      "questionJa": "私は毎日歩いて学校に行きます。",
+      "words": [
+        "I",
+        "walk",
+        "to school",
+        "every day"
+      ],
+      "acceptedAnswers": [
+        "I walk to school every day."
+      ],
+      "explanationJa": "walk to school で「歩いて学校に行く」。場所（to school）→時（every day）の順に並べます。",
+      "structure": [
+        {
+          "text": "I",
+          "role": "主語"
+        },
+        {
+          "text": "walk",
+          "role": "動詞"
+        },
+        {
+          "text": "to school",
+          "role": "場所"
+        },
+        {
+          "text": "every day",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0027",
+      "type": "reorder",
+      "category": "general_verb",
+      "difficulty": 2,
+      "questionJa": "私は自分の部屋で音楽を聞きます。",
+      "words": [
+        "I",
+        "listen to",
+        "music",
+        "in my room"
+      ],
+      "acceptedAnswers": [
+        "I listen to music in my room."
+      ],
+      "explanationJa": "「〜を聞く」はlisten to 〜。toを忘れないようにしましょう。in my room（自分の部屋で）は文の最後に置きます。",
+      "structure": [
+        {
+          "text": "I",
+          "role": "主語"
+        },
+        {
+          "text": "listen to",
+          "role": "動詞"
+        },
+        {
+          "text": "music",
+          "role": "目的語"
+        },
+        {
+          "text": "in my room",
+          "role": "場所"
+        }
+      ],
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0028",
+      "type": "reorder",
+      "category": "general_verb",
+      "difficulty": 2,
+      "questionJa": "私の両親は東京に住んでいます。",
+      "words": [
+        "My parents",
+        "live",
+        "in Tokyo"
+      ],
+      "acceptedAnswers": [
+        "My parents live in Tokyo."
+      ],
+      "explanationJa": "live in 〜で「〜に住んでいる」。My parents（両親）は複数なので、動詞にsは付けません。",
+      "structure": [
+        {
+          "text": "My parents",
+          "role": "主語"
+        },
+        {
+          "text": "live",
+          "role": "動詞"
+        },
+        {
+          "text": "in Tokyo",
+          "role": "場所"
+        }
+      ],
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0029",
+      "type": "reorder",
+      "category": "general_verb",
+      "difficulty": 2,
+      "questionJa": "私は夕食の後に宿題をします。",
+      "words": [
+        "I",
+        "do",
+        "my homework",
+        "after dinner"
+      ],
+      "acceptedAnswers": [
+        "I do my homework after dinner."
+      ],
+      "explanationJa": "「宿題をする」はdo my homework。ここでのdoは「〜をする」という一般動詞です。",
+      "structure": [
+        {
+          "text": "I",
+          "role": "主語"
+        },
+        {
+          "text": "do",
+          "role": "動詞"
+        },
+        {
+          "text": "my homework",
+          "role": "目的語"
+        },
+        {
+          "text": "after dinner",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0030",
+      "type": "reorder",
+      "category": "general_verb",
+      "difficulty": 2,
+      "questionJa": "私たちは日曜日にサッカーをします。",
+      "words": [
+        "We",
+        "play",
+        "soccer",
+        "on Sundays"
+      ],
+      "acceptedAnswers": [
+        "We play soccer on Sundays."
+      ],
+      "explanationJa": "曜日の前にはonを使います。「毎週日曜日に」という習慣はon Sundaysと複数形で表すことが多いです。",
+      "structure": [
+        {
+          "text": "We",
+          "role": "主語"
+        },
+        {
+          "text": "play",
+          "role": "動詞"
+        },
+        {
+          "text": "soccer",
+          "role": "目的語"
+        },
+        {
+          "text": "on Sundays",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0031",
+      "type": "choice",
+      "category": "general_verb",
+      "difficulty": 1,
+      "questionJa": "私は犬を飼っています。",
+      "sentence": "I ___ a dog.",
+      "choices": [
+        "have",
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "have",
+      "acceptedAnswers": [
+        "I have a dog."
+      ],
+      "explanationJa": "「〜を飼っている・持っている」はhaveで表します。I am a dog. だと「私は犬です」という意味になってしまいます。",
+      "choiceNotes": {
+        "am": "I am a dog. は「私は犬です」という意味になってしまいます。「飼っている」はhaveです。"
+      },
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0032",
+      "type": "choice",
+      "category": "general_verb",
+      "difficulty": 1,
+      "questionJa": "私たちは毎日英語を勉強します。",
+      "sentence": "We ___ English every day.",
+      "choices": [
+        "study",
+        "are",
+        "is",
+        "am"
+      ],
+      "answer": "study",
+      "acceptedAnswers": [
+        "We study English every day."
+      ],
+      "explanationJa": "「〜を勉強する」という動作なので一般動詞studyを使います。",
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0033",
+      "type": "choice",
+      "category": "general_verb",
+      "difficulty": 1,
+      "questionJa": "私は毎晩音楽を聞きます。",
+      "sentence": "I ___ to music every night.",
+      "choices": [
+        "listen",
+        "listens",
+        "am",
+        "is"
+      ],
+      "answer": "listen",
+      "acceptedAnswers": [
+        "I listen to music every night."
+      ],
+      "explanationJa": "listen to 〜で「〜を聞く」。主語がIなので、動詞にsは付けません。",
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0034",
+      "type": "choice",
+      "category": "general_verb",
+      "difficulty": 1,
+      "questionJa": "彼らは放課後サッカーをします。",
+      "sentence": "They ___ soccer after school.",
+      "choices": [
+        "play",
+        "plays",
+        "are",
+        "is"
+      ],
+      "answer": "play",
+      "acceptedAnswers": [
+        "They play soccer after school."
+      ],
+      "explanationJa": "主語がThey（複数）なので、動詞はそのままの形playを使います。",
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0035",
+      "type": "choice",
+      "category": "general_verb",
+      "difficulty": 2,
+      "questionJa": "私は7時に朝食を食べます。",
+      "sentence": "I ___ breakfast at seven.",
+      "choices": [
+        "eat",
+        "eats",
+        "am",
+        "is"
+      ],
+      "answer": "eat",
+      "acceptedAnswers": [
+        "I eat breakfast at seven."
+      ],
+      "explanationJa": "「食べる」という動作なので一般動詞eatを使います。主語がIなのでsは付けません。",
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0036",
+      "type": "choice",
+      "category": "general_verb",
+      "difficulty": 2,
+      "questionJa": "私の友達は大阪に住んでいます。",
+      "sentence": "My friends ___ in Osaka.",
+      "choices": [
+        "live",
+        "lives",
+        "is",
+        "am"
+      ],
+      "answer": "live",
+      "acceptedAnswers": [
+        "My friends live in Osaka."
+      ],
+      "explanationJa": "My friends（友達）は複数なので、動詞はliveのままです。",
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0037",
+      "type": "choice",
+      "category": "general_verb",
+      "difficulty": 2,
+      "questionJa": "私たちは先生が好きです。",
+      "sentence": "We ___ our teacher.",
+      "choices": [
+        "like",
+        "likes",
+        "is",
+        "am"
+      ],
+      "answer": "like",
+      "acceptedAnswers": [
+        "We like our teacher."
+      ],
+      "explanationJa": "「〜が好き」はlike。主語がWe（複数）なのでlikeのままにします。",
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0038",
+      "type": "fix",
+      "category": "general_verb",
+      "difficulty": 2,
+      "questionJa": "私はピアノを弾きます。",
+      "wrongSentence": "I am play the piano.",
+      "acceptedAnswers": [
+        "I play the piano."
+      ],
+      "explanationJa": "be動詞（am）と一般動詞（play）は同じ文で一緒に使いません。amを取ります。",
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0039",
+      "type": "fix",
+      "category": "general_verb",
+      "difficulty": 2,
+      "questionJa": "私たちは犬が好きです。",
+      "wrongSentence": "We are like dogs.",
+      "acceptedAnswers": [
+        "We like dogs."
+      ],
+      "explanationJa": "be動詞（are）と一般動詞（like）は一緒に使いません。We are like dogs. だと「私たちは犬のようだ」という意味になってしまいます。",
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0040",
+      "type": "fix",
+      "category": "general_verb",
+      "difficulty": 2,
+      "questionJa": "彼らは京都に住んでいます。",
+      "wrongSentence": "They are live in Kyoto.",
+      "acceptedAnswers": [
+        "They live in Kyoto."
+      ],
+      "explanationJa": "be動詞（are）と一般動詞（live）は一緒に使いません。areを取ります。",
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0041",
+      "type": "fix",
+      "category": "general_verb",
+      "difficulty": 2,
+      "questionJa": "私には兄が1人います。",
+      "wrongSentence": "I am have a brother.",
+      "acceptedAnswers": [
+        "I have a brother."
+      ],
+      "explanationJa": "be動詞（am）と一般動詞（have）は一緒に使いません。amを取ります。",
+      "grammarTags": [
+        "general_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0042",
+      "type": "reorder",
+      "category": "word_order",
+      "difficulty": 1,
+      "questionJa": "私は本を読みます。",
+      "words": [
+        "I",
+        "read",
+        "books"
+      ],
+      "acceptedAnswers": [
+        "I read books."
+      ],
+      "explanationJa": "英語は「主語 → 動詞 → 目的語」の順です。日本語の「本を読む」とは動詞と目的語の順番が逆になります。",
+      "structure": [
+        {
+          "text": "I",
+          "role": "主語"
+        },
+        {
+          "text": "read",
+          "role": "動詞"
+        },
+        {
+          "text": "books",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "word_order",
+        "general_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0043",
+      "type": "reorder",
+      "category": "word_order",
+      "difficulty": 1,
+      "questionJa": "彼女は赤い車を持っています。",
+      "words": [
+        "She",
+        "has",
+        "a red car"
+      ],
+      "extraWords": [
+        "have"
+      ],
+      "acceptedAnswers": [
+        "She has a red car."
+      ],
+      "explanationJa": "形容詞（red）は名詞（car）の前に置きます。主語がSheなのでhaveはhasになります。",
+      "structure": [
+        {
+          "text": "She",
+          "role": "主語"
+        },
+        {
+          "text": "has",
+          "role": "動詞"
+        },
+        {
+          "text": "a red car",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "word_order",
+        "third_person"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0044",
+      "type": "reorder",
+      "category": "word_order",
+      "difficulty": 1,
+      "questionJa": "私はかわいい猫を飼っています。",
+      "words": [
+        "I",
+        "have",
+        "a cute cat"
+      ],
+      "acceptedAnswers": [
+        "I have a cute cat."
+      ],
+      "explanationJa": "形容詞cute（かわいい）は名詞catの前に置き、a cute catの語順になります。",
+      "structure": [
+        {
+          "text": "I",
+          "role": "主語"
+        },
+        {
+          "text": "have",
+          "role": "動詞"
+        },
+        {
+          "text": "a cute cat",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "word_order"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0045",
+      "type": "reorder",
+      "category": "word_order",
+      "difficulty": 2,
+      "questionJa": "私は毎週土曜日に図書館で勉強します。",
+      "words": [
+        "I",
+        "study",
+        "in the library",
+        "every Saturday"
+      ],
+      "acceptedAnswers": [
+        "I study in the library every Saturday.",
+        "Every Saturday I study in the library."
+      ],
+      "explanationJa": "場所（in the library）→時（every Saturday）の順に並べるのが基本です。時を表す語句は文頭に置くこともできます。",
+      "structure": [
+        {
+          "text": "I",
+          "role": "主語"
+        },
+        {
+          "text": "study",
+          "role": "動詞"
+        },
+        {
+          "text": "in the library",
+          "role": "場所"
+        },
+        {
+          "text": "every Saturday",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "word_order"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0046",
+      "type": "reorder",
+      "category": "word_order",
+      "difficulty": 2,
+      "questionJa": "私たちは公園で野球をします。",
+      "words": [
+        "We",
+        "play",
+        "baseball",
+        "in the park"
+      ],
+      "acceptedAnswers": [
+        "We play baseball in the park."
+      ],
+      "explanationJa": "「主語 → 動詞 → 目的語 → 場所」の順です。in the parkは「公園で」。",
+      "structure": [
+        {
+          "text": "We",
+          "role": "主語"
+        },
+        {
+          "text": "play",
+          "role": "動詞"
+        },
+        {
+          "text": "baseball",
+          "role": "目的語"
+        },
+        {
+          "text": "in the park",
+          "role": "場所"
+        }
+      ],
+      "grammarTags": [
+        "word_order"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0047",
+      "type": "reorder",
+      "category": "word_order",
+      "difficulty": 2,
+      "questionJa": "彼らは毎晩テレビを見ます。",
+      "words": [
+        "They",
+        "watch",
+        "TV",
+        "every night"
+      ],
+      "acceptedAnswers": [
+        "They watch TV every night."
+      ],
+      "explanationJa": "「主語 → 動詞 → 目的語 → 時」の順です。every nightは文の最後に置きます。",
+      "structure": [
+        {
+          "text": "They",
+          "role": "主語"
+        },
+        {
+          "text": "watch",
+          "role": "動詞"
+        },
+        {
+          "text": "TV",
+          "role": "目的語"
+        },
+        {
+          "text": "every night",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "word_order"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0048",
+      "type": "reorder",
+      "category": "word_order",
+      "difficulty": 2,
+      "questionJa": "私は姉と一緒に買い物に行きます。",
+      "words": [
+        "I",
+        "go",
+        "shopping",
+        "with my sister"
+      ],
+      "acceptedAnswers": [
+        "I go shopping with my sister."
+      ],
+      "explanationJa": "go shoppingで「買い物に行く」。with my sister（姉と一緒に）は文の最後に置きます。",
+      "structure": [
+        {
+          "text": "I",
+          "role": "主語"
+        },
+        {
+          "text": "go",
+          "role": "動詞"
+        },
+        {
+          "text": "shopping",
+          "role": "目的語"
+        },
+        {
+          "text": "with my sister",
+          "role": "修飾語"
+        }
+      ],
+      "grammarTags": [
+        "word_order"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0049",
+      "type": "reorder",
+      "category": "word_order",
+      "difficulty": 2,
+      "questionJa": "これはとても古い家です。",
+      "words": [
+        "This",
+        "is",
+        "a",
+        "very",
+        "old",
+        "house"
+      ],
+      "acceptedAnswers": [
+        "This is a very old house."
+      ],
+      "explanationJa": "「a + very + 形容詞 + 名詞」の順に並べます。aは一番前、veryは形容詞oldの直前です。",
+      "structure": [
+        {
+          "text": "This",
+          "role": "主語"
+        },
+        {
+          "text": "is",
+          "role": "be動詞"
+        },
+        {
+          "text": "a",
+          "role": "冠詞"
+        },
+        {
+          "text": "very",
+          "role": "修飾語"
+        },
+        {
+          "text": "old",
+          "role": "形容詞"
+        },
+        {
+          "text": "house",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "word_order",
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0050",
+      "type": "reorder",
+      "category": "word_order",
+      "difficulty": 2,
+      "questionJa": "私はよく友達と話します。",
+      "words": [
+        "I",
+        "often",
+        "talk",
+        "with my friends"
+      ],
+      "acceptedAnswers": [
+        "I often talk with my friends."
+      ],
+      "explanationJa": "often（よく）のように頻度を表す副詞は、一般動詞の前に置きます。",
+      "structure": [
+        {
+          "text": "I",
+          "role": "主語"
+        },
+        {
+          "text": "often",
+          "role": "頻度の副詞"
+        },
+        {
+          "text": "talk",
+          "role": "動詞"
+        },
+        {
+          "text": "with my friends",
+          "role": "修飾語"
+        }
+      ],
+      "grammarTags": [
+        "word_order"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0051",
+      "type": "reorder",
+      "category": "word_order",
+      "difficulty": 3,
+      "questionJa": "私の兄は毎朝公園で走ります。",
+      "words": [
+        "My brother",
+        "runs",
+        "in the park",
+        "every morning"
+      ],
+      "extraWords": [
+        "run"
+      ],
+      "acceptedAnswers": [
+        "My brother runs in the park every morning.",
+        "Every morning my brother runs in the park."
+      ],
+      "explanationJa": "場所→時の順に並べます。My brotherは三人称単数なのでrunにsを付けます。",
+      "structure": [
+        {
+          "text": "My brother",
+          "role": "主語"
+        },
+        {
+          "text": "runs",
+          "role": "動詞"
+        },
+        {
+          "text": "in the park",
+          "role": "場所"
+        },
+        {
+          "text": "every morning",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "word_order",
+        "third_person"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0052",
+      "type": "reorder",
+      "category": "word_order",
+      "difficulty": 3,
+      "questionJa": "私はいつも7時に起きます。",
+      "words": [
+        "I",
+        "always",
+        "get up",
+        "at seven"
+      ],
+      "acceptedAnswers": [
+        "I always get up at seven."
+      ],
+      "explanationJa": "always（いつも）は一般動詞の前に置きます。「〜時に」はatを使います。",
+      "structure": [
+        {
+          "text": "I",
+          "role": "主語"
+        },
+        {
+          "text": "always",
+          "role": "頻度の副詞"
+        },
+        {
+          "text": "get up",
+          "role": "動詞"
+        },
+        {
+          "text": "at seven",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "word_order"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0053",
+      "type": "reorder",
+      "category": "word_order",
+      "difficulty": 3,
+      "questionJa": "彼女はいつも幸せです。",
+      "words": [
+        "She",
+        "is",
+        "always",
+        "happy"
+      ],
+      "acceptedAnswers": [
+        "She is always happy."
+      ],
+      "explanationJa": "always・oftenなど頻度を表す副詞は、be動詞の文ではbe動詞の後ろに置きます。",
+      "structure": [
+        {
+          "text": "She",
+          "role": "主語"
+        },
+        {
+          "text": "is",
+          "role": "be動詞"
+        },
+        {
+          "text": "always",
+          "role": "頻度の副詞"
+        },
+        {
+          "text": "happy",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "word_order",
+        "be_verb"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0054",
+      "type": "choice",
+      "category": "word_order",
+      "difficulty": 1,
+      "questionJa": "私はりんごを1つ持っています。",
+      "sentence": "I have ___ apple.",
+      "choices": [
+        "a",
+        "an",
+        "two",
+        "many"
+      ],
+      "answer": "an",
+      "acceptedAnswers": [
+        "I have an apple."
+      ],
+      "explanationJa": "appleは母音（a・i・u・e・o）の音で始まるので、aではなくanを使います。",
+      "choiceNotes": {
+        "a": "appleは母音の音で始まるので、aではなくanを使います。",
+        "two": "twoを使うならapplesと複数形になります。",
+        "many": "manyを使うならapplesと複数形になります。"
+      },
+      "grammarTags": [
+        "word_order"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0055",
+      "type": "choice",
+      "category": "word_order",
+      "difficulty": 1,
+      "questionJa": "これは本です。",
+      "sentence": "This is ___ book.",
+      "choices": [
+        "a",
+        "an",
+        "two",
+        "many"
+      ],
+      "answer": "a",
+      "acceptedAnswers": [
+        "This is a book."
+      ],
+      "explanationJa": "bookは子音の音で始まる数えられる名詞なので、1冊ならaを付けます。",
+      "choiceNotes": {
+        "an": "anは母音の音で始まる語の前で使います。bookは子音の音で始まります。"
+      },
+      "grammarTags": [
+        "word_order"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0056",
+      "type": "choice",
+      "category": "word_order",
+      "difficulty": 2,
+      "questionJa": "私は公園でテニスをします。",
+      "sentence": "I play tennis ___ the park.",
+      "choices": [
+        "in",
+        "to",
+        "of",
+        "from"
+      ],
+      "answer": "in",
+      "acceptedAnswers": [
+        "I play tennis in the park."
+      ],
+      "explanationJa": "「（公園など）の中で」と場所を表すときはinを使います。",
+      "grammarTags": [
+        "word_order"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0057",
+      "type": "choice",
+      "category": "word_order",
+      "difficulty": 2,
+      "questionJa": "私たちはバスで学校に行きます。",
+      "sentence": "We go to school ___ bus.",
+      "choices": [
+        "by",
+        "on",
+        "with",
+        "in"
+      ],
+      "answer": "by",
+      "acceptedAnswers": [
+        "We go to school by bus."
+      ],
+      "explanationJa": "交通手段を表すときは「by + 乗り物」を使います。このときbusにaやtheは付けません。",
+      "grammarTags": [
+        "word_order"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0058",
+      "type": "choice",
+      "category": "word_order",
+      "difficulty": 2,
+      "questionJa": "私は毎朝6時に起きます。",
+      "sentence": "I get up ___ six every morning.",
+      "choices": [
+        "at",
+        "on",
+        "in",
+        "to"
+      ],
+      "answer": "at",
+      "acceptedAnswers": [
+        "I get up at six every morning."
+      ],
+      "explanationJa": "時刻を表すときはatを使います。",
+      "grammarTags": [
+        "word_order"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0059",
+      "type": "choice",
+      "category": "word_order",
+      "difficulty": 2,
+      "questionJa": "私は日曜日にゲームをします。",
+      "sentence": "I play games ___ Sundays.",
+      "choices": [
+        "on",
+        "at",
+        "in",
+        "to"
+      ],
+      "answer": "on",
+      "acceptedAnswers": [
+        "I play games on Sundays."
+      ],
+      "explanationJa": "曜日の前にはonを使います。",
+      "grammarTags": [
+        "word_order"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0060",
+      "type": "reorder",
+      "category": "third_person",
+      "difficulty": 1,
+      "questionJa": "彼は毎日サッカーをします。",
+      "words": [
+        "He",
+        "plays",
+        "soccer",
+        "every day"
+      ],
+      "extraWords": [
+        "play"
+      ],
+      "acceptedAnswers": [
+        "He plays soccer every day.",
+        "Every day he plays soccer."
+      ],
+      "explanationJa": "主語がHeで現在の肯定文なので、一般動詞playにsを付けてplaysにします。",
+      "structure": [
+        {
+          "text": "He",
+          "role": "主語"
+        },
+        {
+          "text": "plays",
+          "role": "動詞"
+        },
+        {
+          "text": "soccer",
+          "role": "目的語"
+        },
+        {
+          "text": "every day",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0061",
+      "type": "reorder",
+      "category": "third_person",
+      "difficulty": 1,
+      "questionJa": "彼女は英語を話します。",
+      "words": [
+        "She",
+        "speaks",
+        "English"
+      ],
+      "extraWords": [
+        "speak"
+      ],
+      "acceptedAnswers": [
+        "She speaks English."
+      ],
+      "explanationJa": "主語がSheなので、speakにsを付けてspeaksにします。",
+      "structure": [
+        {
+          "text": "She",
+          "role": "主語"
+        },
+        {
+          "text": "speaks",
+          "role": "動詞"
+        },
+        {
+          "text": "English",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0062",
+      "type": "reorder",
+      "category": "third_person",
+      "difficulty": 1,
+      "questionJa": "私の父はコーヒーが好きです。",
+      "words": [
+        "My father",
+        "likes",
+        "coffee"
+      ],
+      "extraWords": [
+        "like"
+      ],
+      "acceptedAnswers": [
+        "My father likes coffee."
+      ],
+      "explanationJa": "My father（私の父）は三人称単数なので、likeにsを付けます。",
+      "structure": [
+        {
+          "text": "My father",
+          "role": "主語"
+        },
+        {
+          "text": "likes",
+          "role": "動詞"
+        },
+        {
+          "text": "coffee",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0063",
+      "type": "reorder",
+      "category": "third_person",
+      "difficulty": 2,
+      "questionJa": "ケンは毎晩テレビを見ます。",
+      "words": [
+        "Ken",
+        "watches",
+        "TV",
+        "every night"
+      ],
+      "extraWords": [
+        "watch"
+      ],
+      "acceptedAnswers": [
+        "Ken watches TV every night."
+      ],
+      "explanationJa": "watchのように-chで終わる動詞は、sではなくesを付けてwatchesにします。",
+      "structure": [
+        {
+          "text": "Ken",
+          "role": "主語"
+        },
+        {
+          "text": "watches",
+          "role": "動詞"
+        },
+        {
+          "text": "TV",
+          "role": "目的語"
+        },
+        {
+          "text": "every night",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0064",
+      "type": "reorder",
+      "category": "third_person",
+      "difficulty": 2,
+      "questionJa": "彼女は図書館で勉強します。",
+      "words": [
+        "She",
+        "studies",
+        "in the library"
+      ],
+      "extraWords": [
+        "study"
+      ],
+      "acceptedAnswers": [
+        "She studies in the library."
+      ],
+      "explanationJa": "studyのように「子音字 + y」で終わる動詞は、yをiに変えてesを付け、studiesにします。",
+      "structure": [
+        {
+          "text": "She",
+          "role": "主語"
+        },
+        {
+          "text": "studies",
+          "role": "動詞"
+        },
+        {
+          "text": "in the library",
+          "role": "場所"
+        }
+      ],
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0065",
+      "type": "reorder",
+      "category": "third_person",
+      "difficulty": 2,
+      "questionJa": "彼は自転車を2台持っています。",
+      "words": [
+        "He",
+        "has",
+        "two bikes"
+      ],
+      "extraWords": [
+        "have"
+      ],
+      "acceptedAnswers": [
+        "He has two bikes."
+      ],
+      "explanationJa": "主語が三人称単数のとき、haveはhavesではなくhasになります。",
+      "structure": [
+        {
+          "text": "He",
+          "role": "主語"
+        },
+        {
+          "text": "has",
+          "role": "動詞"
+        },
+        {
+          "text": "two bikes",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0066",
+      "type": "reorder",
+      "category": "third_person",
+      "difficulty": 2,
+      "questionJa": "私の姉は早く起きます。",
+      "words": [
+        "My sister",
+        "gets up",
+        "early"
+      ],
+      "extraWords": [
+        "get up"
+      ],
+      "acceptedAnswers": [
+        "My sister gets up early."
+      ],
+      "explanationJa": "get up（起きる）のように2語の動詞は、getの方にsを付けてgets upにします。",
+      "structure": [
+        {
+          "text": "My sister",
+          "role": "主語"
+        },
+        {
+          "text": "gets up",
+          "role": "動詞"
+        },
+        {
+          "text": "early",
+          "role": "修飾語"
+        }
+      ],
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0067",
+      "type": "reorder",
+      "category": "third_person",
+      "difficulty": 2,
+      "questionJa": "その店は9時に開きます。",
+      "words": [
+        "The shop",
+        "opens",
+        "at nine"
+      ],
+      "extraWords": [
+        "open"
+      ],
+      "acceptedAnswers": [
+        "The shop opens at nine."
+      ],
+      "explanationJa": "The shop（その店）は三人称単数なので、openにsを付けます。",
+      "structure": [
+        {
+          "text": "The shop",
+          "role": "主語"
+        },
+        {
+          "text": "opens",
+          "role": "動詞"
+        },
+        {
+          "text": "at nine",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0068",
+      "type": "reorder",
+      "category": "third_person",
+      "difficulty": 3,
+      "questionJa": "彼は毎朝6時に家を出ます。",
+      "words": [
+        "He",
+        "leaves",
+        "home",
+        "at six",
+        "every morning"
+      ],
+      "extraWords": [
+        "leave"
+      ],
+      "acceptedAnswers": [
+        "He leaves home at six every morning."
+      ],
+      "explanationJa": "leave homeで「家を出る」。主語がHeなのでleavesにします。時刻（at six）→every morningの順に並べます。",
+      "structure": [
+        {
+          "text": "He",
+          "role": "主語"
+        },
+        {
+          "text": "leaves",
+          "role": "動詞"
+        },
+        {
+          "text": "home",
+          "role": "目的語"
+        },
+        {
+          "text": "at six",
+          "role": "時"
+        },
+        {
+          "text": "every morning",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0069",
+      "type": "reorder",
+      "category": "third_person",
+      "difficulty": 3,
+      "questionJa": "私の祖母は京都に住んでいます。",
+      "words": [
+        "My grandmother",
+        "lives",
+        "in Kyoto"
+      ],
+      "extraWords": [
+        "live"
+      ],
+      "acceptedAnswers": [
+        "My grandmother lives in Kyoto."
+      ],
+      "explanationJa": "My grandmother（祖母）は三人称単数なので、liveにsを付けます。",
+      "structure": [
+        {
+          "text": "My grandmother",
+          "role": "主語"
+        },
+        {
+          "text": "lives",
+          "role": "動詞"
+        },
+        {
+          "text": "in Kyoto",
+          "role": "場所"
+        }
+      ],
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0070",
+      "type": "reorder",
+      "category": "third_person",
+      "difficulty": 3,
+      "questionJa": "ユキは毎日ピアノを練習します。",
+      "words": [
+        "Yuki",
+        "practices",
+        "the piano",
+        "every day"
+      ],
+      "extraWords": [
+        "practice"
+      ],
+      "acceptedAnswers": [
+        "Yuki practices the piano every day."
+      ],
+      "explanationJa": "主語のYukiは三人称単数なのでpracticesにします。楽器にはふつうtheを付けます。",
+      "structure": [
+        {
+          "text": "Yuki",
+          "role": "主語"
+        },
+        {
+          "text": "practices",
+          "role": "動詞"
+        },
+        {
+          "text": "the piano",
+          "role": "目的語"
+        },
+        {
+          "text": "every day",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0071",
+      "type": "choice",
+      "category": "third_person",
+      "difficulty": 1,
+      "questionJa": "彼は毎週日曜日にテニスをします。",
+      "sentence": "He ___ tennis every Sunday.",
+      "choices": [
+        "play",
+        "plays",
+        "playing",
+        "is"
+      ],
+      "answer": "plays",
+      "acceptedAnswers": [
+        "He plays tennis every Sunday."
+      ],
+      "explanationJa": "主語がHeで現在の肯定文なので、playにsを付けます。",
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0072",
+      "type": "choice",
+      "category": "third_person",
+      "difficulty": 1,
+      "questionJa": "彼女は猫を飼っています。",
+      "sentence": "She ___ a cat.",
+      "choices": [
+        "have",
+        "has",
+        "haves",
+        "having"
+      ],
+      "answer": "has",
+      "acceptedAnswers": [
+        "She has a cat."
+      ],
+      "explanationJa": "主語がSheのとき、haveはhasになります。havesという形はありません。",
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0073",
+      "type": "choice",
+      "category": "third_person",
+      "difficulty": 1,
+      "questionJa": "私の兄は数学が好きです。",
+      "sentence": "My brother ___ math.",
+      "choices": [
+        "like",
+        "likes",
+        "liking",
+        "are"
+      ],
+      "answer": "likes",
+      "acceptedAnswers": [
+        "My brother likes math."
+      ],
+      "explanationJa": "My brother（私の兄）は三人称単数なので、likeにsを付けます。",
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0074",
+      "type": "choice",
+      "category": "third_person",
+      "difficulty": 2,
+      "questionJa": "トムは夕食の後に宿題をします。",
+      "sentence": "Tom ___ his homework after dinner.",
+      "choices": [
+        "do",
+        "does",
+        "dos",
+        "doing"
+      ],
+      "answer": "does",
+      "acceptedAnswers": [
+        "Tom does his homework after dinner."
+      ],
+      "explanationJa": "主語がTomなので、doはdoesになります。dosという形はありません。",
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0075",
+      "type": "choice",
+      "category": "third_person",
+      "difficulty": 2,
+      "questionJa": "彼女は毎晩テレビを見ます。",
+      "sentence": "She ___ TV every evening.",
+      "choices": [
+        "watch",
+        "watchs",
+        "watches",
+        "watching"
+      ],
+      "answer": "watches",
+      "acceptedAnswers": [
+        "She watches TV every evening."
+      ],
+      "explanationJa": "watchは-chで終わるので、esを付けてwatchesにします。",
+      "choiceNotes": {
+        "watchs": "-chで終わる動詞にはsではなくesを付けます。"
+      },
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0076",
+      "type": "choice",
+      "category": "third_person",
+      "difficulty": 2,
+      "questionJa": "父は電車で仕事に行きます。",
+      "sentence": "My father ___ to work by train.",
+      "choices": [
+        "go",
+        "gos",
+        "goes",
+        "going"
+      ],
+      "answer": "goes",
+      "acceptedAnswers": [
+        "My father goes to work by train."
+      ],
+      "explanationJa": "goは-oで終わるので、esを付けてgoesにします。",
+      "choiceNotes": {
+        "gos": "-oで終わる動詞にはesを付けます。"
+      },
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0077",
+      "type": "choice",
+      "category": "third_person",
+      "difficulty": 2,
+      "questionJa": "その赤ちゃんはよく泣きます。",
+      "sentence": "The baby ___ a lot.",
+      "choices": [
+        "cry",
+        "crys",
+        "cries",
+        "crying"
+      ],
+      "answer": "cries",
+      "acceptedAnswers": [
+        "The baby cries a lot."
+      ],
+      "explanationJa": "cryは「子音字 + y」で終わるので、yをiに変えてesを付け、criesにします。",
+      "choiceNotes": {
+        "crys": "「子音字 + y」で終わる動詞は、yをiに変えてesを付けます。"
+      },
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0078",
+      "type": "choice",
+      "category": "third_person",
+      "difficulty": 2,
+      "questionJa": "ミカとアヤはバレーボールをします。",
+      "sentence": "Mika and Aya ___ volleyball.",
+      "choices": [
+        "play",
+        "plays",
+        "playing",
+        "is"
+      ],
+      "answer": "play",
+      "acceptedAnswers": [
+        "Mika and Aya play volleyball."
+      ],
+      "explanationJa": "「Mika and Aya」は2人なので複数扱いです。複数の主語のときは動詞にsを付けません。",
+      "choiceNotes": {
+        "plays": "主語が2人（複数）なので、sは付けません。"
+      },
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0079",
+      "type": "choice",
+      "category": "third_person",
+      "difficulty": 3,
+      "questionJa": "クラスのみんなは先生が好きです。",
+      "sentence": "Everyone in my class ___ the teacher.",
+      "choices": [
+        "like",
+        "likes",
+        "liking",
+        "are"
+      ],
+      "answer": "likes",
+      "acceptedAnswers": [
+        "Everyone in my class likes the teacher."
+      ],
+      "explanationJa": "everyone（みんな）は意味は複数っぽいですが、文法上は単数扱いです。そのためlikeにsを付けます。",
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0080",
+      "type": "fix",
+      "category": "third_person",
+      "difficulty": 2,
+      "questionJa": "彼はサッカーをします。",
+      "wrongSentence": "He play soccer.",
+      "acceptedAnswers": [
+        "He plays soccer."
+      ],
+      "explanationJa": "主語がHeで現在の肯定文なので、playにsを付けてplaysにします。",
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0081",
+      "type": "fix",
+      "category": "third_person",
+      "difficulty": 2,
+      "questionJa": "彼女には姉妹が1人います。",
+      "wrongSentence": "She haves a sister.",
+      "acceptedAnswers": [
+        "She has a sister."
+      ],
+      "explanationJa": "三人称単数の主語のとき、haveはhasになります。havesという形はありません。",
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0082",
+      "type": "fix",
+      "category": "third_person",
+      "difficulty": 2,
+      "questionJa": "母はドラマを見ます。",
+      "wrongSentence": "My mother watchs dramas.",
+      "acceptedAnswers": [
+        "My mother watches dramas."
+      ],
+      "explanationJa": "watchは-chで終わる動詞なので、sではなくesを付けてwatchesにします。",
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0083",
+      "type": "fix",
+      "category": "third_person",
+      "difficulty": 3,
+      "questionJa": "ケンは毎日英語を勉強します。",
+      "wrongSentence": "Ken study English every day.",
+      "acceptedAnswers": [
+        "Ken studies English every day."
+      ],
+      "explanationJa": "主語のKenは三人称単数です。studyはyをiに変えてesを付け、studiesにします。",
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0084",
+      "type": "fix",
+      "category": "third_person",
+      "difficulty": 3,
+      "questionJa": "6月はたくさん雨が降ります。",
+      "wrongSentence": "It rain a lot in June.",
+      "acceptedAnswers": [
+        "It rains a lot in June."
+      ],
+      "explanationJa": "天気を表すItは三人称単数なので、rainにsを付けてrainsにします。",
+      "grammarTags": [
+        "third_person"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0085",
+      "type": "reorder",
+      "category": "negative",
+      "difficulty": 1,
+      "questionJa": "私は猫が好きではありません。",
+      "words": [
+        "I",
+        "don't",
+        "like",
+        "cats"
+      ],
+      "extraWords": [
+        "am"
+      ],
+      "acceptedAnswers": [
+        "I don't like cats."
+      ],
+      "explanationJa": "一般動詞の否定文は、動詞の前にdon't（do not）を置きます。",
+      "structure": [
+        {
+          "text": "I",
+          "role": "主語"
+        },
+        {
+          "text": "don't",
+          "role": "否定"
+        },
+        {
+          "text": "like",
+          "role": "動詞"
+        },
+        {
+          "text": "cats",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "negative",
+        "general_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0086",
+      "type": "reorder",
+      "category": "negative",
+      "difficulty": 1,
+      "questionJa": "彼は学生ではありません。",
+      "words": [
+        "He",
+        "is not",
+        "a student"
+      ],
+      "extraWords": [
+        "doesn't"
+      ],
+      "acceptedAnswers": [
+        "He is not a student."
+      ],
+      "explanationJa": "be動詞の否定文は、be動詞の後ろにnotを置きます。is notはisn'tと短くすることもできます。",
+      "structure": [
+        {
+          "text": "He",
+          "role": "主語"
+        },
+        {
+          "text": "is not",
+          "role": "be動詞 + not"
+        },
+        {
+          "text": "a student",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "negative",
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0087",
+      "type": "reorder",
+      "category": "negative",
+      "difficulty": 1,
+      "questionJa": "私は疲れていません。",
+      "words": [
+        "I",
+        "am not",
+        "tired"
+      ],
+      "extraWords": [
+        "don't"
+      ],
+      "acceptedAnswers": [
+        "I am not tired."
+      ],
+      "explanationJa": "be動詞amの否定文はam notです。tired（疲れた）は形容詞なので、be動詞の文で否定します。",
+      "structure": [
+        {
+          "text": "I",
+          "role": "主語"
+        },
+        {
+          "text": "am not",
+          "role": "be動詞 + not"
+        },
+        {
+          "text": "tired",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "negative",
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0088",
+      "type": "reorder",
+      "category": "negative",
+      "difficulty": 2,
+      "questionJa": "彼らは肉を食べません。",
+      "words": [
+        "They",
+        "don't",
+        "eat",
+        "meat"
+      ],
+      "extraWords": [
+        "aren't"
+      ],
+      "acceptedAnswers": [
+        "They don't eat meat."
+      ],
+      "explanationJa": "主語がTheyで一般動詞eatの否定文なので、eatの前にdon'tを置きます。",
+      "structure": [
+        {
+          "text": "They",
+          "role": "主語"
+        },
+        {
+          "text": "don't",
+          "role": "否定"
+        },
+        {
+          "text": "eat",
+          "role": "動詞"
+        },
+        {
+          "text": "meat",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "negative"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0089",
+      "type": "reorder",
+      "category": "negative",
+      "difficulty": 2,
+      "questionJa": "彼女は車を持っていません。",
+      "words": [
+        "She",
+        "doesn't",
+        "have",
+        "a car"
+      ],
+      "extraWords": [
+        "has"
+      ],
+      "acceptedAnswers": [
+        "She doesn't have a car."
+      ],
+      "explanationJa": "主語が三人称単数の否定文はdoesn'tを使います。doesn'tの後ろの動詞は原形なので、hasではなくhaveです。",
+      "structure": [
+        {
+          "text": "She",
+          "role": "主語"
+        },
+        {
+          "text": "doesn't",
+          "role": "否定"
+        },
+        {
+          "text": "have",
+          "role": "動詞"
+        },
+        {
+          "text": "a car",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "negative",
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0090",
+      "type": "reorder",
+      "category": "negative",
+      "difficulty": 2,
+      "questionJa": "私の兄は朝食を食べません。",
+      "words": [
+        "My brother",
+        "doesn't",
+        "eat",
+        "breakfast"
+      ],
+      "extraWords": [
+        "eats"
+      ],
+      "acceptedAnswers": [
+        "My brother doesn't eat breakfast."
+      ],
+      "explanationJa": "My brotherは三人称単数なのでdoesn'tを使い、その後の動詞は原形eatにします。",
+      "structure": [
+        {
+          "text": "My brother",
+          "role": "主語"
+        },
+        {
+          "text": "doesn't",
+          "role": "否定"
+        },
+        {
+          "text": "eat",
+          "role": "動詞"
+        },
+        {
+          "text": "breakfast",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "negative",
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0091",
+      "type": "reorder",
+      "category": "negative",
+      "difficulty": 2,
+      "questionJa": "これは私のかばんではありません。",
+      "words": [
+        "This",
+        "isn't",
+        "my bag"
+      ],
+      "extraWords": [
+        "doesn't"
+      ],
+      "acceptedAnswers": [
+        "This isn't my bag."
+      ],
+      "explanationJa": "be動詞の文の否定なので、isn't（is not）を使います。",
+      "structure": [
+        {
+          "text": "This",
+          "role": "主語"
+        },
+        {
+          "text": "isn't",
+          "role": "be動詞 + not"
+        },
+        {
+          "text": "my bag",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "negative",
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0092",
+      "type": "reorder",
+      "category": "negative",
+      "difficulty": 2,
+      "questionJa": "私たちは日曜日には学校に行きません。",
+      "words": [
+        "We",
+        "don't",
+        "go",
+        "to school",
+        "on Sundays"
+      ],
+      "acceptedAnswers": [
+        "We don't go to school on Sundays."
+      ],
+      "explanationJa": "一般動詞goの否定文なので、goの前にdon'tを置きます。",
+      "structure": [
+        {
+          "text": "We",
+          "role": "主語"
+        },
+        {
+          "text": "don't",
+          "role": "否定"
+        },
+        {
+          "text": "go",
+          "role": "動詞"
+        },
+        {
+          "text": "to school",
+          "role": "場所"
+        },
+        {
+          "text": "on Sundays",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "negative"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0093",
+      "type": "reorder",
+      "category": "negative",
+      "difficulty": 3,
+      "questionJa": "ケンは週末には勉強しません。",
+      "words": [
+        "Ken",
+        "doesn't",
+        "study",
+        "on weekends"
+      ],
+      "extraWords": [
+        "studies"
+      ],
+      "acceptedAnswers": [
+        "Ken doesn't study on weekends."
+      ],
+      "explanationJa": "Kenは三人称単数なのでdoesn'tを使い、動詞は原形studyにします。",
+      "structure": [
+        {
+          "text": "Ken",
+          "role": "主語"
+        },
+        {
+          "text": "doesn't",
+          "role": "否定"
+        },
+        {
+          "text": "study",
+          "role": "動詞"
+        },
+        {
+          "text": "on weekends",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "negative",
+        "third_person"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0094",
+      "type": "reorder",
+      "category": "negative",
+      "difficulty": 3,
+      "questionJa": "その店は月曜日には開いていません。",
+      "words": [
+        "The shop",
+        "isn't",
+        "open",
+        "on Mondays"
+      ],
+      "extraWords": [
+        "doesn't"
+      ],
+      "acceptedAnswers": [
+        "The shop isn't open on Mondays."
+      ],
+      "explanationJa": "ここでのopenは「開いている」という形容詞です。be動詞の文なのでisn'tで否定します。",
+      "structure": [
+        {
+          "text": "The shop",
+          "role": "主語"
+        },
+        {
+          "text": "isn't",
+          "role": "be動詞 + not"
+        },
+        {
+          "text": "open",
+          "role": "補語"
+        },
+        {
+          "text": "on Mondays",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "negative",
+        "be_verb"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0095",
+      "type": "choice",
+      "category": "negative",
+      "difficulty": 1,
+      "questionJa": "私はにんじんが好きではありません。",
+      "sentence": "I ___ like carrots.",
+      "choices": [
+        "don't",
+        "doesn't",
+        "am not",
+        "isn't"
+      ],
+      "answer": "don't",
+      "acceptedAnswers": [
+        "I don't like carrots."
+      ],
+      "explanationJa": "主語がIで一般動詞likeの否定文なので、don'tを使います。",
+      "choiceNotes": {
+        "am not": "be動詞と一般動詞likeは一緒に使いません。一般動詞の否定はdon'tです。"
+      },
+      "grammarTags": [
+        "negative"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0096",
+      "type": "choice",
+      "category": "negative",
+      "difficulty": 1,
+      "questionJa": "彼女は医者ではありません。",
+      "sentence": "She ___ a doctor.",
+      "choices": [
+        "isn't",
+        "don't",
+        "doesn't",
+        "aren't"
+      ],
+      "answer": "isn't",
+      "acceptedAnswers": [
+        "She isn't a doctor."
+      ],
+      "explanationJa": "「〜ではない」はbe動詞の否定文です。主語がSheなのでisn'tを使います。",
+      "choiceNotes": {
+        "doesn't": "この文には一般動詞がありません。「〜ではない」はbe動詞の否定（isn't）で表します。"
+      },
+      "grammarTags": [
+        "negative",
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0097",
+      "type": "choice",
+      "category": "negative",
+      "difficulty": 1,
+      "questionJa": "彼らは中国出身ではありません。",
+      "sentence": "They ___ from China.",
+      "choices": [
+        "aren't",
+        "isn't",
+        "don't",
+        "doesn't"
+      ],
+      "answer": "aren't",
+      "acceptedAnswers": [
+        "They aren't from China."
+      ],
+      "explanationJa": "主語がTheyなので、be動詞areの否定形aren'tを使います。",
+      "grammarTags": [
+        "negative",
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0098",
+      "type": "choice",
+      "category": "negative",
+      "difficulty": 2,
+      "questionJa": "彼はギターを弾きません。",
+      "sentence": "He ___ play the guitar.",
+      "choices": [
+        "doesn't",
+        "don't",
+        "isn't",
+        "not"
+      ],
+      "answer": "doesn't",
+      "acceptedAnswers": [
+        "He doesn't play the guitar."
+      ],
+      "explanationJa": "主語がHe（三人称単数）で一般動詞の否定文なので、doesn'tを使います。",
+      "choiceNotes": {
+        "don't": "主語がHe（三人称単数）なので、don'tではなくdoesn'tを使います。",
+        "not": "一般動詞の否定文では、notだけでなくdoesn'tの形にします。"
+      },
+      "grammarTags": [
+        "negative",
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0099",
+      "type": "choice",
+      "category": "negative",
+      "difficulty": 2,
+      "questionJa": "私の猫は水が好きではありません。",
+      "sentence": "My cat ___ like water.",
+      "choices": [
+        "doesn't",
+        "don't",
+        "isn't",
+        "aren't"
+      ],
+      "answer": "doesn't",
+      "acceptedAnswers": [
+        "My cat doesn't like water."
+      ],
+      "explanationJa": "My cat（私の猫）は三人称単数なので、doesn'tを使います。",
+      "grammarTags": [
+        "negative",
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0100",
+      "type": "choice",
+      "category": "negative",
+      "difficulty": 2,
+      "questionJa": "私は今忙しくありません。",
+      "sentence": "I ___ busy now.",
+      "choices": [
+        "am not",
+        "don't",
+        "doesn't",
+        "isn't"
+      ],
+      "answer": "am not",
+      "acceptedAnswers": [
+        "I am not busy now."
+      ],
+      "explanationJa": "busy（忙しい）は形容詞なので、be動詞の文で否定します。主語がIなのでam notです。",
+      "grammarTags": [
+        "negative",
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0101",
+      "type": "choice",
+      "category": "negative",
+      "difficulty": 2,
+      "questionJa": "彼女はコーヒーを飲みません。",
+      "sentence": "She doesn't ___ coffee.",
+      "choices": [
+        "drink",
+        "drinks",
+        "drinking",
+        "drank"
+      ],
+      "answer": "drink",
+      "acceptedAnswers": [
+        "She doesn't drink coffee."
+      ],
+      "explanationJa": "doesn'tの後ろの動詞は、必ず原形（sの付かない形）にします。",
+      "choiceNotes": {
+        "drinks": "doesn'tの後ろの動詞は原形です。sは付けません。"
+      },
+      "grammarTags": [
+        "negative",
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0102",
+      "type": "choice",
+      "category": "negative",
+      "difficulty": 3,
+      "questionJa": "私たちはペットを飼っていません。",
+      "sentence": "We ___ have any pets.",
+      "choices": [
+        "don't",
+        "doesn't",
+        "aren't",
+        "not"
+      ],
+      "answer": "don't",
+      "acceptedAnswers": [
+        "We don't have any pets."
+      ],
+      "explanationJa": "主語がWeで一般動詞haveの否定文なので、don'tを使います。否定文では「1匹も」の意味でanyを使います。",
+      "grammarTags": [
+        "negative"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0103",
+      "type": "fix",
+      "category": "negative",
+      "difficulty": 2,
+      "questionJa": "彼は魚が好きではありません。",
+      "wrongSentence": "He don't like fish.",
+      "acceptedAnswers": [
+        "He doesn't like fish."
+      ],
+      "explanationJa": "主語がHe（三人称単数）なので、don'tではなくdoesn'tを使います。",
+      "grammarTags": [
+        "negative",
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0104",
+      "type": "fix",
+      "category": "negative",
+      "difficulty": 2,
+      "questionJa": "私はテニスをしません。",
+      "wrongSentence": "I not play tennis.",
+      "acceptedAnswers": [
+        "I don't play tennis."
+      ],
+      "explanationJa": "一般動詞の否定文は、notだけでなくdon't（do not）を動詞の前に置きます。",
+      "grammarTags": [
+        "negative"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0105",
+      "type": "fix",
+      "category": "negative",
+      "difficulty": 3,
+      "questionJa": "彼女はピアノを弾きません。",
+      "wrongSentence": "She doesn't plays the piano.",
+      "acceptedAnswers": [
+        "She doesn't play the piano."
+      ],
+      "explanationJa": "doesn'tを使ったら、後ろの動詞は原形にします。playsではなくplayです。",
+      "grammarTags": [
+        "negative",
+        "third_person"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0106",
+      "type": "fix",
+      "category": "negative",
+      "difficulty": 3,
+      "questionJa": "彼らはおなかがすいていません。",
+      "wrongSentence": "They don't are hungry.",
+      "acceptedAnswers": [
+        "They aren't hungry.",
+        "They're not hungry."
+      ],
+      "explanationJa": "hungryは形容詞なので、be動詞の否定文にします。don'tとareを一緒には使わず、aren't（are not）とします。",
+      "grammarTags": [
+        "negative",
+        "be_verb"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0107",
+      "type": "reorder",
+      "category": "question",
+      "difficulty": 1,
+      "questionJa": "あなたは学生ですか。",
+      "words": [
+        "Are",
+        "you",
+        "a student"
+      ],
+      "extraWords": [
+        "Do"
+      ],
+      "acceptedAnswers": [
+        "Are you a student?"
+      ],
+      "explanationJa": "be動詞の疑問文は、be動詞を主語の前に出します。",
+      "structure": [
+        {
+          "text": "Are",
+          "role": "be動詞"
+        },
+        {
+          "text": "you",
+          "role": "主語"
+        },
+        {
+          "text": "a student",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "question",
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0108",
+      "type": "reorder",
+      "category": "question",
+      "difficulty": 1,
+      "questionJa": "これはあなたの本ですか。",
+      "words": [
+        "Is",
+        "this",
+        "your book"
+      ],
+      "extraWords": [
+        "Does"
+      ],
+      "acceptedAnswers": [
+        "Is this your book?"
+      ],
+      "explanationJa": "be動詞isを主語thisの前に出して疑問文にします。",
+      "structure": [
+        {
+          "text": "Is",
+          "role": "be動詞"
+        },
+        {
+          "text": "this",
+          "role": "主語"
+        },
+        {
+          "text": "your book",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "question",
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0109",
+      "type": "reorder",
+      "category": "question",
+      "difficulty": 1,
+      "questionJa": "あなたは犬が好きですか。",
+      "words": [
+        "Do",
+        "you",
+        "like",
+        "dogs"
+      ],
+      "extraWords": [
+        "Are"
+      ],
+      "acceptedAnswers": [
+        "Do you like dogs?"
+      ],
+      "explanationJa": "一般動詞の疑問文は、文の最初にDoを置きます。",
+      "structure": [
+        {
+          "text": "Do",
+          "role": "疑問"
+        },
+        {
+          "text": "you",
+          "role": "主語"
+        },
+        {
+          "text": "like",
+          "role": "動詞"
+        },
+        {
+          "text": "dogs",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "question"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0110",
+      "type": "reorder",
+      "category": "question",
+      "difficulty": 2,
+      "questionJa": "彼はテニスをしますか。",
+      "words": [
+        "Does",
+        "he",
+        "play",
+        "tennis"
+      ],
+      "extraWords": [
+        "plays"
+      ],
+      "acceptedAnswers": [
+        "Does he play tennis?"
+      ],
+      "explanationJa": "主語が三人称単数の疑問文はDoesで始めます。Doesを使ったら、動詞は原形playにします。",
+      "structure": [
+        {
+          "text": "Does",
+          "role": "疑問"
+        },
+        {
+          "text": "he",
+          "role": "主語"
+        },
+        {
+          "text": "play",
+          "role": "動詞"
+        },
+        {
+          "text": "tennis",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "question",
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0111",
+      "type": "reorder",
+      "category": "question",
+      "difficulty": 2,
+      "questionJa": "彼女はピアノを弾きますか。",
+      "words": [
+        "Does",
+        "she",
+        "play",
+        "the piano"
+      ],
+      "extraWords": [
+        "plays"
+      ],
+      "acceptedAnswers": [
+        "Does she play the piano?"
+      ],
+      "explanationJa": "主語がsheなのでDoesで始め、動詞は原形playにします。",
+      "structure": [
+        {
+          "text": "Does",
+          "role": "疑問"
+        },
+        {
+          "text": "she",
+          "role": "主語"
+        },
+        {
+          "text": "play",
+          "role": "動詞"
+        },
+        {
+          "text": "the piano",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "question",
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0112",
+      "type": "reorder",
+      "category": "question",
+      "difficulty": 2,
+      "questionJa": "彼らはあなたの友達ですか。",
+      "words": [
+        "Are",
+        "they",
+        "your friends"
+      ],
+      "extraWords": [
+        "Do"
+      ],
+      "acceptedAnswers": [
+        "Are they your friends?"
+      ],
+      "explanationJa": "主語がtheyなのでbe動詞はare。疑問文はAreを主語の前に出します。",
+      "structure": [
+        {
+          "text": "Are",
+          "role": "be動詞"
+        },
+        {
+          "text": "they",
+          "role": "主語"
+        },
+        {
+          "text": "your friends",
+          "role": "補語"
+        }
+      ],
+      "grammarTags": [
+        "question",
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0113",
+      "type": "reorder",
+      "category": "question",
+      "difficulty": 2,
+      "questionJa": "あなたは毎日英語を勉強しますか。",
+      "words": [
+        "Do",
+        "you",
+        "study",
+        "English",
+        "every day"
+      ],
+      "extraWords": [
+        "Are"
+      ],
+      "acceptedAnswers": [
+        "Do you study English every day?"
+      ],
+      "explanationJa": "一般動詞studyの疑問文なので、Doで始めます。",
+      "structure": [
+        {
+          "text": "Do",
+          "role": "疑問"
+        },
+        {
+          "text": "you",
+          "role": "主語"
+        },
+        {
+          "text": "study",
+          "role": "動詞"
+        },
+        {
+          "text": "English",
+          "role": "目的語"
+        },
+        {
+          "text": "every day",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "question"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0114",
+      "type": "reorder",
+      "category": "question",
+      "difficulty": 3,
+      "questionJa": "あなたのお父さんは車を運転しますか。",
+      "words": [
+        "Does",
+        "your father",
+        "drive",
+        "a car"
+      ],
+      "extraWords": [
+        "drives"
+      ],
+      "acceptedAnswers": [
+        "Does your father drive a car?"
+      ],
+      "explanationJa": "your father（あなたのお父さん）は三人称単数なのでDoesで始め、動詞は原形driveにします。",
+      "structure": [
+        {
+          "text": "Does",
+          "role": "疑問"
+        },
+        {
+          "text": "your father",
+          "role": "主語"
+        },
+        {
+          "text": "drive",
+          "role": "動詞"
+        },
+        {
+          "text": "a car",
+          "role": "目的語"
+        }
+      ],
+      "grammarTags": [
+        "question",
+        "third_person"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0115",
+      "type": "reorder",
+      "category": "question",
+      "difficulty": 3,
+      "questionJa": "その電車は8時に出発しますか。",
+      "words": [
+        "Does",
+        "the train",
+        "leave",
+        "at eight"
+      ],
+      "extraWords": [
+        "leaves"
+      ],
+      "acceptedAnswers": [
+        "Does the train leave at eight?"
+      ],
+      "explanationJa": "the trainは三人称単数なのでDoesで始め、動詞は原形leaveにします。",
+      "structure": [
+        {
+          "text": "Does",
+          "role": "疑問"
+        },
+        {
+          "text": "the train",
+          "role": "主語"
+        },
+        {
+          "text": "leave",
+          "role": "動詞"
+        },
+        {
+          "text": "at eight",
+          "role": "時"
+        }
+      ],
+      "grammarTags": [
+        "question",
+        "third_person"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0116",
+      "type": "reorder",
+      "category": "question",
+      "difficulty": 3,
+      "questionJa": "あなたのお姉さんは東京に住んでいますか。",
+      "words": [
+        "Does",
+        "your sister",
+        "live",
+        "in Tokyo"
+      ],
+      "extraWords": [
+        "lives"
+      ],
+      "acceptedAnswers": [
+        "Does your sister live in Tokyo?"
+      ],
+      "explanationJa": "your sisterは三人称単数なのでDoesで始め、動詞は原形liveにします。",
+      "structure": [
+        {
+          "text": "Does",
+          "role": "疑問"
+        },
+        {
+          "text": "your sister",
+          "role": "主語"
+        },
+        {
+          "text": "live",
+          "role": "動詞"
+        },
+        {
+          "text": "in Tokyo",
+          "role": "場所"
+        }
+      ],
+      "grammarTags": [
+        "question",
+        "third_person"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0117",
+      "type": "choice",
+      "category": "question",
+      "difficulty": 1,
+      "questionJa": "あなたはおなかがすいていますか。",
+      "sentence": "___ you hungry?",
+      "choices": [
+        "Are",
+        "Do",
+        "Is",
+        "Does"
+      ],
+      "answer": "Are",
+      "acceptedAnswers": [
+        "Are you hungry?"
+      ],
+      "explanationJa": "hungry（おなかがすいた）は形容詞なので、be動詞の疑問文にします。主語がyouなのでAreです。",
+      "choiceNotes": {
+        "Do": "hungryは形容詞で、この文には一般動詞がありません。be動詞の疑問文にします。"
+      },
+      "grammarTags": [
+        "question",
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0118",
+      "type": "choice",
+      "category": "question",
+      "difficulty": 1,
+      "questionJa": "あなたはサッカーをしますか。",
+      "sentence": "___ you play soccer?",
+      "choices": [
+        "Do",
+        "Are",
+        "Does",
+        "Is"
+      ],
+      "answer": "Do",
+      "acceptedAnswers": [
+        "Do you play soccer?"
+      ],
+      "explanationJa": "一般動詞playの疑問文で、主語がyouなのでDoで始めます。",
+      "choiceNotes": {
+        "Are": "この文には一般動詞playがあるので、be動詞ではなくDoを使います。"
+      },
+      "grammarTags": [
+        "question"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0119",
+      "type": "choice",
+      "category": "question",
+      "difficulty": 1,
+      "questionJa": "彼女は先生ですか。",
+      "sentence": "___ she a teacher?",
+      "choices": [
+        "Is",
+        "Does",
+        "Are",
+        "Do"
+      ],
+      "answer": "Is",
+      "acceptedAnswers": [
+        "Is she a teacher?"
+      ],
+      "explanationJa": "「〜ですか」というbe動詞の疑問文です。主語がsheなのでIsを使います。",
+      "grammarTags": [
+        "question",
+        "be_verb"
+      ],
+      "baseExp": 8
+    },
+    {
+      "id": "w1_0120",
+      "type": "choice",
+      "category": "question",
+      "difficulty": 2,
+      "questionJa": "彼は日本語を話しますか。",
+      "sentence": "___ he speak Japanese?",
+      "choices": [
+        "Does",
+        "Do",
+        "Is",
+        "Are"
+      ],
+      "answer": "Does",
+      "acceptedAnswers": [
+        "Does he speak Japanese?"
+      ],
+      "explanationJa": "主語がhe（三人称単数）で一般動詞の疑問文なので、Doesで始めます。",
+      "choiceNotes": {
+        "Do": "主語がhe（三人称単数）なので、DoではなくDoesを使います。"
+      },
+      "grammarTags": [
+        "question",
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0121",
+      "type": "choice",
+      "category": "question",
+      "difficulty": 2,
+      "questionJa": "あなたのお兄さんは数学が好きですか。",
+      "sentence": "Does your brother ___ math?",
+      "choices": [
+        "like",
+        "likes",
+        "liking",
+        "is"
+      ],
+      "answer": "like",
+      "acceptedAnswers": [
+        "Does your brother like math?"
+      ],
+      "explanationJa": "Doesで始まる疑問文では、動詞は原形（sの付かない形）にします。",
+      "choiceNotes": {
+        "likes": "Doesを使った疑問文では、動詞は原形です。sは付けません。"
+      },
+      "grammarTags": [
+        "question",
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0122",
+      "type": "choice",
+      "category": "question",
+      "difficulty": 2,
+      "questionJa": "「これはあなたのかばんですか。」「はい、そうです。」",
+      "sentence": "Is this your bag? — Yes, it ___.",
+      "choices": [
+        "is",
+        "does",
+        "do",
+        "are"
+      ],
+      "answer": "is",
+      "acceptedAnswers": [
+        "Is this your bag? — Yes, it is."
+      ],
+      "explanationJa": "Is 〜?の疑問文にはbe動詞isを使って答えます。thisは答えの文ではitに変わります。",
+      "grammarTags": [
+        "question",
+        "be_verb"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0123",
+      "type": "choice",
+      "category": "question",
+      "difficulty": 2,
+      "questionJa": "「あなたは猫が好きですか。」「いいえ、好きではありません。」",
+      "sentence": "Do you like cats? — No, I ___.",
+      "choices": [
+        "don't",
+        "am not",
+        "doesn't",
+        "isn't"
+      ],
+      "answer": "don't",
+      "acceptedAnswers": [
+        "Do you like cats? — No, I don't."
+      ],
+      "explanationJa": "Do 〜?の疑問文には、doを使って答えます。主語がIなので「No, I don't.」です。",
+      "grammarTags": [
+        "question"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0124",
+      "type": "choice",
+      "category": "question",
+      "difficulty": 3,
+      "questionJa": "「ケンは野球をしますか。」「はい、します。」",
+      "sentence": "Does Ken play baseball? — Yes, he ___.",
+      "choices": [
+        "does",
+        "do",
+        "is",
+        "plays"
+      ],
+      "answer": "does",
+      "acceptedAnswers": [
+        "Does Ken play baseball? — Yes, he does."
+      ],
+      "explanationJa": "Does 〜?の疑問文にはdoesを使って答えます。Kenは答えの文ではheに変わります。",
+      "grammarTags": [
+        "question",
+        "third_person"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0125",
+      "type": "choice",
+      "category": "question",
+      "difficulty": 3,
+      "questionJa": "あなたのご両親は大阪に住んでいますか。",
+      "sentence": "___ your parents live in Osaka?",
+      "choices": [
+        "Do",
+        "Does",
+        "Are",
+        "Is"
+      ],
+      "answer": "Do",
+      "acceptedAnswers": [
+        "Do your parents live in Osaka?"
+      ],
+      "explanationJa": "your parents（あなたの両親）は複数なので、DoesではなくDoを使います。",
+      "choiceNotes": {
+        "Does": "your parentsは2人（複数）なので、Doesではなく Doを使います。"
+      },
+      "grammarTags": [
+        "question"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0126",
+      "type": "fix",
+      "category": "question",
+      "difficulty": 2,
+      "questionJa": "彼は音楽が好きですか。",
+      "wrongSentence": "Do he like music?",
+      "acceptedAnswers": [
+        "Does he like music?"
+      ],
+      "explanationJa": "主語がhe（三人称単数）なので、DoではなくDoesで始めます。",
+      "grammarTags": [
+        "question",
+        "third_person"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0127",
+      "type": "fix",
+      "category": "question",
+      "difficulty": 2,
+      "questionJa": "あなたはギターを弾きますか。",
+      "wrongSentence": "Are you play the guitar?",
+      "acceptedAnswers": [
+        "Do you play the guitar?"
+      ],
+      "explanationJa": "playは一般動詞なので、be動詞Areではなく、Doで疑問文を作ります。",
+      "grammarTags": [
+        "question"
+      ],
+      "baseExp": 10
+    },
+    {
+      "id": "w1_0128",
+      "type": "fix",
+      "category": "question",
+      "difficulty": 3,
+      "questionJa": "彼女はケーキが好きですか。",
+      "wrongSentence": "Does she likes cake?",
+      "acceptedAnswers": [
+        "Does she like cake?"
+      ],
+      "explanationJa": "Doesで始まる疑問文では、動詞は原形にします。likesではなくlikeです。",
+      "grammarTags": [
+        "question",
+        "third_person"
+      ],
+      "baseExp": 12
+    },
+    {
+      "id": "w1_0129",
+      "type": "fix",
+      "category": "question",
+      "difficulty": 3,
+      "questionJa": "あなたのお母さんは夕食を作りますか。",
+      "wrongSentence": "Is your mother cook dinner?",
+      "acceptedAnswers": [
+        "Does your mother cook dinner?"
+      ],
+      "explanationJa": "cook（料理する）は一般動詞なので、be動詞Isではなく、Doesで疑問文を作ります。",
+      "grammarTags": [
+        "question",
+        "third_person"
+      ],
+      "baseExp": 12
+    }
+  ]
+}
